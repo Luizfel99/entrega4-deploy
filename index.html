@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma digital para ONGs - Projetos sociais, voluntariado e doações.">
+  <title>Plataforma ONG - Início</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>🤝 Plataforma ONG</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="doacoes.html">Doar</a></li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Conectando doadores a causas reais</h2>
+      <p>Transparência, impacto e confiança para fortalecer ONGs e transformar vidas através de projetos sociais verificados.</p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="projetos.html" style="background: var(--primary-blue); color: white; padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 0.5rem; font-weight: 600;">Conheça Projetos</a>
+        <a href="sobre.html" style="background: var(--gray-100); color: var(--gray-800); padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 0.5rem; font-weight: 600;">Como Funciona</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projetos em Destaque</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="assets/img/img1.svg" alt="Mutirão de saúde" class="small-image">
+          <h3>Mutirão de Saúde Comunitária</h3>
+          <p>Atendimento médico gratuito para comunidades carentes, incluindo consultas, exames e medicamentos básicos.</p>
+          <a href="doacoes.html" style="background: var(--success-green); color: white; padding: 0.5rem 1rem; text-decoration: none; border-radius: 0.375rem; font-weight: 500; display: inline-block;">Doar Agora</a>
+        </div>
+              <a class="btn btn--primary" href="doacoes.html">Doar Agora</a>
+            </div>
+          </div>
+        <div class="card">
+          <img src="assets/img/img2.svg" alt="Educação infantil" class="small-image">
+          <h3>Educação para Todos</h3>
+          <p>Programa de alfabetização e reforço escolar para crianças em vulnerabilidade social.</p>
+          <a href="doacoes.html" style="background: var(--info-cyan); color: white; padding: 0.5rem 1rem; text-decoration: none; border-radius: 0.375rem; font-weight: 500; display: inline-block;">Doar Agora</a>
+        </div>
+
+        <div class="card">
+          <img src="assets/img/img3.svg" alt="Meio ambiente" class="small-image">
+          <h3>Preserve o Verde</h3>
+          <p>Reflorestamento de áreas degradadas e educação ambiental em escolas públicas.</p>
+          <a href="doacoes.html" style="background: var(--success-green); color: white; padding: 0.5rem 1rem; text-decoration: none; border-radius: 0.375rem; font-weight: 500; display: inline-block;">Doar Agora</a>
+        </div>
+      </div>
+    </section>
+      </div>
+    </section>
+
+    <section class="campaigns-events container mt-4">
+      <div class="row">
+        <div class="col-md-6">
+          <div class="campaigns">
+            <h2>Campanha Atual</h2>
+            <h3>Construção da sala de estudos</h3>
+            <p><strong>Meta:</strong> R$ 20.000</p>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" aria-valuetext="65%">
+              <span style="width:65%"></span>
+            </div>
+            <p class="note">R$ 13.000 arrecadados (65%) — <a href="doacoes.html">Contribua</a></p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="events">
+            <h2>Próximos Eventos</h2>
+            <ul>
+              <li><strong>12/out/2025</strong> — Mutirão de Saúde (Centro Comunitário)</li>
+              <li><strong>25/out/2025</strong> — Oficina de Capacitação (Sede)</li>
+              <li><strong>05/nov/2025</strong> — Feira Solidária</li>
+            </ul>
+            <p class="more"><a href="projetos.html">Inscreva-se nos eventos »</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials container mt-4">
+      <h2>Depoimentos</h2>
+      <div class="testimonial-list">
+        <blockquote>
+          "Participei do projeto de capacitação e hoje trabalho numa área que nunca imaginei. A plataforma mudou minha vida."
+          <cite>— Ana, beneficiária</cite>
+        </blockquote>
+        <blockquote>
+          "Como voluntário, encontrei formas práticas de ajudar e me conectar com a comunidade local. Recomendo participar!"
+          <cite>— Carlos, voluntário</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="newsletter-cta">
+      <h3>Receba novidades</h3>
+      <p>Assine nossa newsletter para receber atualizações sobre projetos, eventos e oportunidades de voluntariado.</p>
+      <form id="homeNewsletter">
+        <label for="homeEmail">E-mail</label>
+        <input type="email" id="homeEmail" name="homeEmail" required>
+        <button type="submit" class="btn-primary">Assinar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <form>
+      <fieldset>
+        <legend>Inscreva-se na Newsletter</legend>
+
+        <label for="emailNews">E-mail:</label>
+        <input type="email" id="emailNews" name="emailNews" required>
+
+  <label>Preferências:</label><br>
+  <span class="pref-item"><input type="checkbox" id="pref-projetos" name="conteudo" value="projetos"> <label for="pref-projetos">Projetos</label></span>
+  <span class="pref-item"><input type="checkbox" id="pref-eventos" name="conteudo" value="eventos"> <label for="pref-eventos">Eventos</label></span>
+  <span class="pref-item"><input type="checkbox" id="pref-noticias" name="conteudo" value="noticias"> <label for="pref-noticias">Notícias</label></span>
+
+        <button type="submit">Assinar</button>
+      </fieldset>
+    </form>
+    <div class="footer-meta">
+      <div class="social">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 12a10 10 0 10-11.5 9.9v-7H8.5v-3h2v-2.3c0-2 1.2-3.1 3-3.1.9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.2V12h2.3l-.4 3h-1.9v7A10 10 0 0022 12z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 6.5A4.5 4.5 0 1016.5 13 4.5 4.5 0 0012 8.5zm6.8-3.4a1.2 1.2 0 11-1.2-1.2 1.2 1.2 0 011.2 1.2z"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4.98 3.5A2.5 2.5 0 007.5 6a2.5 2.5 0 01-2.52 2.5A2.5 2.5 0 014.98 3.5zM3 9h4v12H3zM9 9h3.8v1.6h.1a4.2 4.2 0 013.8-2.1c4.1 0 4.9 2.7 4.9 6.2V21H19v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+      </div>
+      <p>&copy; 2025 Plataforma ONG - Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
